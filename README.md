@@ -1,7 +1,10 @@
-### Hi there 👋
+# IamRufo993 / hidsp
 
-Building open-source CLI tools and developer infrastructure for AI coding agents.
+Open-source tools and developer infrastructure for reliable AI-agent workflows.
 
-- **[dot-agents](<copilot-ref kind="repo" target-id="https://github.com/hidsp/dot-agents" label="hidsp/dot-agents" />)** — Single source of truth for AI coding agent rules, skills, and MCP servers across Claude Code, OpenAI Codex CLI, and Cursor.
+## Ecosystem
 
-`TypeScript` · `Node.js` · `Python` · `CLI` · `MCP`
+- **[dot-agents](https://github.com/hidsp/dot-agents)** — CLI and TypeScript SDK for managing agent rules, skills, and MCP configuration from one source.
+- **[dot-agents-mcp](https://github.com/hidsp/dot-agents-mcp)** — MCP server that audits, previews, and safely syncs agent configuration.
+
+`TypeScript` · `Node.js` · `MCP` · `CLI`
